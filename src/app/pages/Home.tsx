@@ -407,10 +407,9 @@ function Projects() {
 }
 
 function Education() {
-  const { college, degree, year, batch, short, status } = site.education
+  const { college, degree, year, short, status } = site.education
   const rows = [
     ['Academic year', year],
-    ['Batch', batch],
     ['College', `${short}, Mumbai`],
     ['Degree', 'B.Sc. IT'],
   ]

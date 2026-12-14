@@ -25,7 +25,7 @@ export const site = {
     { label: 'Based in', value: 'Mumbai, India' },
     { label: 'Studying', value: 'B.Sc. Information Technology' },
     { label: 'College', value: 'VSIT, Mumbai' },
-    { label: 'Academic year', value: 'First Year · Batch B10' },
+    { label: 'Academic year', value: 'First Year' },
   ],
   interests: [
     'Football',
@@ -40,7 +40,6 @@ export const site = {
     short: 'VSIT',
     degree: 'B.Sc. Information Technology',
     year: 'First Year',
-    batch: 'B10',
     status: 'Ongoing',
   },
   marquee: ['Software Development', 'Graphic Design', 'Football', 'Entrepreneurship', 'Web Development', 'Technology'],

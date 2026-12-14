@@ -412,6 +412,7 @@ function Education() {
     ['Academic year', year],
     ['College', `${short}, Mumbai`],
     ['Degree', 'B.Sc. IT'],
+    ['Location', site.location],
   ]
   return (
     <section id="education" className="scroll-mt-24 border-b border-line bg-surface/40">

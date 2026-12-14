@@ -50,13 +50,14 @@ export interface Skill {
   name: string
   category: string
   note: string
-  icon: 'markup' | 'style' | 'script' | 'python' | 'php' | 'database' | 'git' | 'github' | 'design' | 'poster' | 'logo'
+  icon: 'markup' | 'style' | 'script' | 'java' | 'python' | 'php' | 'database' | 'git' | 'github' | 'design' | 'poster' | 'logo'
 }
 
 export const technicalSkills: Skill[] = [
   { name: 'HTML', category: 'Markup', note: 'Clean, semantic structure for accessible pages.', icon: 'markup' },
   { name: 'CSS', category: 'Styling', note: 'Responsive layouts, type and motion.', icon: 'style' },
   { name: 'JavaScript', category: 'Language', note: 'Interaction and logic in the browser.', icon: 'script' },
+  { name: 'Java', category: 'Language', note: 'Object-oriented programs and core concepts.', icon: 'java' },
   { name: 'Python', category: 'Language', note: 'Scripts, small tools and problem solving.', icon: 'python' },
   { name: 'PHP', category: 'Backend', note: 'Server-side logic for dynamic web pages.', icon: 'php' },
   { name: 'MySQL', category: 'Database', note: 'Structured data, queries and records.', icon: 'database' },

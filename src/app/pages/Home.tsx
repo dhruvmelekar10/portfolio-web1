@@ -407,7 +407,7 @@ function Projects() {
 }
 
 function Education() {
-  const { college, degree, year, short, status } = site.education
+  const { college, url, degree, year, short, status } = site.education
   const rows = [
     ['Academic year', year],
     ['College', `${short}, Mumbai`],
@@ -440,7 +440,17 @@ function Education() {
                   {status}
                 </span>
               </div>
-              <h3 className="relative mt-9 max-w-lg font-display text-[27px] leading-[1.06] sm:text-[37px]">{college}</h3>
+              <h3 className="relative mt-9 max-w-lg font-display text-[27px] leading-[1.06] sm:text-[37px]">
+                <a
+                  href={url}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="group inline-flex items-start gap-2 transition-colors hover:text-accent"
+                >
+                  {college}
+                  <ArrowUpRight className="mt-1.5 size-5 shrink-0 text-faint transition-colors group-hover:text-accent" />
+                </a>
+              </h3>
               <p className="relative mt-3 text-[14.5px] text-muted">{degree}</p>
               <dl className="relative mt-8 grid grid-cols-2 gap-px overflow-hidden rounded-[14px] border border-line bg-line">
                 {rows.map(([label, value]) => (

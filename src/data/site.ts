@@ -37,6 +37,7 @@ export const site = {
   ],
   education: {
     college: 'Vidyalankar School of Information Technology',
+    url: 'https://vsit.edu.in/',
     short: 'VSIT',
     degree: 'B.Sc. Information Technology',
     year: 'First Year',

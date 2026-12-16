@@ -1,7 +1,7 @@
 import { ArrowUpRight, Mail, MapPin } from 'lucide-react'
 
 import { site } from '../../data/site'
-import { BallIcon, GitHubIcon, InstagramIcon, LinkedInIcon } from './icons'
+import { BallIcon, GitHubIcon, InstagramIcon, LinkedInIcon, WhatsAppIcon } from './icons'
 import { Lines, Magnetic, Reveal } from './motion'
 import { useLocalTime } from './Nav'
 
@@ -33,7 +33,7 @@ export function Footer() {
               lines={['Let’s build', <>something <span className="text-accent">good</span>.</>]}
             />
             <Reveal delay={0.15} className="mt-7 max-w-md text-[14.5px] leading-relaxed text-muted">
-              <p>Open to internships, freelance design work and software projects. Email is the fastest way to reach me.</p>
+              <p>Open to internships, freelance design work and software projects. Email or WhatsApp is the fastest way to reach me.</p>
             </Reveal>
           </div>
 
@@ -46,6 +46,20 @@ export function Footer() {
                 <span className="inline-flex min-w-0 items-center gap-2.5">
                   <Mail className="size-4 shrink-0" />
                   <span className="truncate">{site.email}</span>
+                </span>
+                <ArrowUpRight className="size-4 shrink-0 transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
+              </a>
+            </Magnetic>
+            <Magnetic className="w-full">
+              <a
+                href={site.whatsapp.href}
+                target="_blank"
+                rel="noreferrer"
+                className="group flex h-14 w-full items-center justify-between gap-3 rounded-control border border-line-strong bg-surface px-5 text-[13.5px] font-medium text-fg transition-colors hover:border-accent/50 hover:bg-surface-2 sm:text-[14.5px]"
+              >
+                <span className="inline-flex min-w-0 items-center gap-2.5">
+                  <WhatsAppIcon className="size-4 shrink-0 text-accent" />
+                  <span className="truncate">Chat on WhatsApp · {site.whatsapp.number}</span>
                 </span>
                 <ArrowUpRight className="size-4 shrink-0 transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
               </a>

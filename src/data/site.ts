@@ -7,6 +7,10 @@ export const site = {
   region: 'Mumbai, Maharashtra, India',
   timezone: 'Asia/Kolkata',
   email: 'dhruvmelekar69@gmail.com',
+  whatsapp: {
+    number: '+91 90824 10318',
+    href: 'https://wa.me/919082410318',
+  },
   availability: 'Open to internships and freelance work',
   roles: ['IT Student', 'Aspiring Software Developer', 'Graphic Designer', 'Footballer', 'Entrepreneur'],
   intro:
